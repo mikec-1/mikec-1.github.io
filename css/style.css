@@ -272,6 +272,41 @@ p {
   color: var(--color-text);
 }
 
+/* Produktbereich */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.license-note {
+  background-color: #eef2ff;
+  border-left: 3px solid var(--color-primary);
+  border-radius: var(--radius);
+  padding: 0.75rem;
+  margin: var(--space-xs) 0 var(--space-md);
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
 /* Barrierefreiheit: Reduzierte Bewegung */
 @media (prefers-reduced-motion: reduce) {
   html {
