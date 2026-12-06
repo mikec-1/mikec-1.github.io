@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt &amp; Impressum - Tutor Cole</title>
+  <meta name="description" content="Kontakt und Impressum der Tutor Cole GmbH nach § 24 Mediengesetz und § 5 ECG.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" width="36" height="36" class="site-logo">
+        <span>Tutor Cole</span>
+      </a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Shop</a></li>
+          <li><a href="about.html">Über uns &amp; Marken</a></li>
+          <li><a href="lizenzen.html">Lizenzen</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt &amp; Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Kontakt &amp; Impressum</h1>
+
+    <section id="kontakt" class="section card" aria-labelledby="kontakt-heading">
+      <h2 id="kontakt-heading">Kontakt</h2>
+      <p>
+        Bei Fragen zu unserer Lernsoftware oder zum Prüfungs-Paket schreiben Sie uns gerne eine
+        E-Mail an <a href="mailto:office@tutor-cole.at">office@tutor-cole.at</a>, rufen Sie unter
+        +43 1 555 0142 (fiktiv) an oder nutzen Sie das Formular.
+      </p>
+
+      <form id="contact-form" class="contact-form">
+        <div class="form-field">
+          <label for="contact-name">Name *</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="contact-email">E-Mail *</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="contact-message">Nachricht *</label>
+          <textarea id="contact-message" name="message" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" title="Nur ein Mock!">Nachricht senden</button>
+        <p id="form-feedback" class="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="impressum" class="section card" aria-labelledby="impressum-heading">
+      <h2 id="impressum-heading">Impressum</h2>
+      <p>
+        Pflichtangaben nach § 24 und § 25 Mediengesetz, § 5 ECG, § 14 UGB sowie § 63 GewO
+        (alle Firmenangaben sind für die LVA Daten und Informatikrecht fiktiv).
+      </p>
+
+      <p>
+        <strong>Tutor Cole GmbH</strong><br>
+        Favoritenstraße 12<br>
+        1040 Wien, Österreich
+      </p>
+
+      <p>
+        <strong>Unternehmensgegenstand:</strong> Entwicklung und Vertrieb von Lernsoftware und digitalen Lernunterlagen (IT-Dienstleistungen)<br>
+        <strong>Kontakt:</strong> E-Mail <a href="mailto:office@tutor-cole.at">office@tutor-cole.at</a>, Tel. +43 1 555 0142 (fiktiv)
+      </p>
+
+      <p>
+        <strong>UID-Nummer:</strong> ATU78421509 (fiktiv)<br>
+        <strong>Firmenbuchnummer:</strong> FN 614829 a (fiktiv)<br>
+        <strong>Firmenbuchgericht:</strong> Handelsgericht Wien<br>
+        <strong>Sitz:</strong> Wien
+      </p>
+
+      <p>
+        <strong>Kammer:</strong> Wirtschaftskammer Wien (WKO), Fachgruppe UBIT<br>
+        <strong>Aufsichtsbehörde:</strong> Magistratisches Bezirksamt für den 4./5. Bezirk, Wien<br>
+        <strong>Berufsrecht:</strong> Gewerbeordnung (<a href="https://www.ris.bka.gv.at">https://www.ris.bka.gv.at</a>)
+      </p>
+
+      <p>
+        <strong>Geschäftsführung &amp; Anteile (§ 25 Abs. 2 MedienG):</strong> Michael Cole (Geschäftsführer, 60 %), Anna Gruber (20 %), Lukas Berger (20 %) (fiktiv)<br>
+        <strong>Blattlinie (§ 25 Abs. 4 MedienG):</strong> Infos zu unseren Lernprogrammen und Übungspaketen für Mathe, Informatik und Physik.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tutor Cole GmbH, Wien</p>
+      <nav class="footer-nav" aria-label="Rechtliches und Service">
+        <ul>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="lizenzen.html">Lizenzbedingungen</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="kontakt.html">Kontakt &amp; Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      this.reset();
+      document.getElementById("form-feedback").textContent =
+        "Danke, die Nachricht wurde simuliert (auf dieser Übungsseite wird nichts abgeschickt).";
+    });
+  </script>
+</body>
+</html>
