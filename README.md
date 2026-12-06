@@ -28,7 +28,7 @@ Statischer Webshop für ein fiktives Software-Start-up im Rahmen der LVA Daten u
 2. **Prüfungs-Paket: Mathe & Informatik (E-Book + Übungsdatensatz):**
    * *Einmalkauf (€ 19,90):* PDF-Skriptum mit Lösungen und fertigen Datensätzen für Tutor Cole Studio.
 
-## Geplante Seiten
+## Seiten
 
 * `index.html` - Startseite & Webshop
 * `about.html` - Über uns, 3 Markenformen (Nizza-Klassen) & Mediennachweise
@@ -39,6 +39,6 @@ Statischer Webshop für ein fiktives Software-Start-up im Rahmen der LVA Daten u
 
 ## Technik
 
-* Reines HTML5, CSS3 (`css/style.css`) und ein bisschen Vanilla JS (`js/main.js`)
+* Reines HTML5, CSS3 (`css/style.css`) und ein kleines Inline-Script für das gemockte Kontaktformular
 * Kein Backend, Bestellungen, Downloads und Formulare sind lokal gemockt
 * Hosting über GitHub Pages mit relativen Pfaden
